@@ -1,0 +1,129 @@
+/*COMENTARIO*/
+
+/*Formatação da minha página*/
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #7e0b0b;
+    color: rgb(247, 242, 242);
+}
+.cabecalho{
+    background-color: #ff0000;
+    padding: 20px 40px;
+    display: flex;/*Eles passasm a ficar na mesma fila*/
+    justify-content: space-between;/*coloca cada filho separado*/
+    align-items: center;
+    border-bottom: 2px solid #000000;/*linha */
+    box-shadow:0 12px 20px #f4efef;/*luz */
+}
+.logo{
+    font-size: 36px;
+    font-weight: bold;/*Define a espessura - NEGRITO*/
+    color: aliceblue;
+}
+.menu a{
+    color: #fcf8f8; 
+    text-decoration: none; 
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.6s ease;
+}
+.container{
+    max-width: 1250px;/*Largura máxima da tela*/
+    margin: 40px auto;/*Margem*/
+    padding: 0 20px;
+}
+.titulo-secao{
+    font-size: 50px;
+    margin-bottom: 5px;
+    color: #f7eeee;
+    text-align: center; 
+    background-color: #ff0000;
+    padding: 20px 40px;
+    box-shadow: 0 0 20px 5px white;
+}
+.subtitulo{
+    color: wheat;
+    margin-bottom: 30px;
+    text-align: center;
+    height: 50px;
+}
+.grade-filmes{
+    display: grid;/*Organizar todos os elementos (filhos) em linhas e colunas*/
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+.card-filme{
+    background-color:  #ff0000;
+    border-radius: 10px;/*Arredonda os 4 cantos*/
+    overflow: hidden;/*Esconder e cortar qualquer conteúdo que ultrapasse os limites*/
+    box-shadow:0 4px 12px #ff0606;
+    display: flex;
+    flex-direction: column;/*muda o eixo de alinhamento, fazendo com que os elementos filho fiquem um embaixo do outro*/
+}
+.card-filme:hover{
+    transform: translateY(-15px);/*eleva o card para cima*/
+    box-shadow: 0 10px 20px blanchedalmond;
+}
+.poster{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;/*Garante que todas as imagens fiquem com altura perfeita*/
+}
+.conteudo-filme{
+    padding: 20px;
+    display: flex;/*lado a lado*/
+    flex-direction: column;
+    flex-grow: 1;/*estica verticalmente e empurra o botão para base*/
+}
+.genero{
+    font-size: 12px;
+    color: rgb(25, 19, 19);
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin: 0px 0 10px 0;
+}
+.nome-filme{
+    font-size: 20px;
+    margin: 5px 0 10px 0;
+}
+.sinopse{
+    font-size: 15px;
+    color: #e6cccc;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+.sessoes{
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+.horario{
+    display: inline-block;
+    background-color: #b32121;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-left: 4px;
+    color: #12f176;
+    font-weight: bold;
+}
+.botao-comprar{
+    display: block;
+    text-align: center;
+    background-color: #090707;
+    color: #f4efef;
+    padding: 12px 0;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.botao-comprar:hover{
+    background-color: #d2c4c4;
+}
