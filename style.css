@@ -127,3 +127,134 @@ body{
 .botao-comprar:hover{
     background-color: #d2c4c4;
 }
+
+.area-inscricao{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;/*Alinha o topo de todas as colunas*/    
+}
+
+.coluna-form{
+    flex: 1;/*Faz o formulario crescer proporcionalmente*/
+    min-width: 320px;
+    background-color: #ff0000;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #fcf8f8;
+}
+
+.coluna-midia{
+    flex: 1;
+    min-width: 320px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.coluna-form label{
+    font-size: 14px;
+    font-weight: bold;
+    color: #f4efef;
+}
+
+.coluna-form input[type="text"],
+.coluna-form input[type="password"],
+.coluna-form input[type="email"],
+.coluna-form input[type="date"],
+.coluna-form select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: #534848;
+    border-radius: 5px;
+    color: #f7eeee;
+    font-size: 14px;
+}
+.btn-enviar{
+    background-color: #ebe2e2;
+    color: #063ef8;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;/*Transforma a seta do mouse em uma mãozinha*/
+}
+.btn-limpar{
+    background-color: #ebe2e2;
+    color: #063ef8;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;/*Transforma a seta do mouse em uma mãozinha*/
+    margin-left: 10px;
+}
+.btn-enviar:hover{
+    background-color: #000000;
+}
+.btn-limpar:hover{
+    background-color: #000000;
+}
+.filme{
+    background-color: #ff0000;
+    font-size: 30px;
+    padding: 20px 40px;
+    display: flex;/*Eles passasm a ficar na mesma fila*/
+    justify-content: space-between;/*coloca cada filho separado*/
+    align-items: center;
+    border-bottom: 2px solid #000000;/*linha */
+    box-shadow:0 12px 20px #f4efef;
+}
+.meia{
+    background-color: #ff0000;
+    font-size: 30px;
+    padding: 20px 40px;
+    justify-content: space-between;/*coloca cada filho separado*/
+    align-items: right;
+    border-bottom: 2px solid #000000;/*linha */
+    box-shadow:0 12px 20px #f4efef
+}
+.inteira{
+    background-color: #ff0000;
+    font-size: 30px;
+    padding: 20px 40px;
+    justify-content: space-between;/*coloca cada filho separado*/
+    align-items: right;
+    border-bottom: 2px solid #000000;/*linha */
+    box-shadow:0 12px 20px #f4efef
+}
+.idoso{
+    background-color: #ff0000;
+    font-size: 30px;
+    padding: 20px 40px;
+    justify-content: space-between;/*coloca cada filho separado*/
+    align-items: right;
+    border-bottom: 2px solid #000000;/*linha */
+    box-shadow:0 12px 20px #f4efef
+}
+.imgs{
+    width: 20;
+    height: 230px;
+    object-fit: cover;
+}
+.card{
+    background-color:  #ff0000;
+    font-size: 30px;
+    border-radius: 5px;/*Arredonda os 4 cantos*/
+    overflow: hidden;/*Esconder e cortar qualquer conteúdo que ultrapasse os limites*/
+    box-shadow:0 4px 12px #ff0606;
+    flex-direction: column;
+    border-bottom: 2px solid #000000;/*linha */
+    box-shadow:0 12px 20px #f4efef;
+    color: #12f176;
+    
+}
+.imgss{
+     width: 20;
+    height: 250px;
+    object-fit: cover    
+}
+.card:hover{
+    background-color: #b00e0e;
+}
