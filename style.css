@@ -258,3 +258,31 @@ body{
 .card:hover{
     background-color: #b00e0e;
 }
+.tabela-cardapio{
+    width: 80%;
+    border-radius: 10px;
+
+}
+.tabela-preco{
+    width: 100%;
+    background-color: #786b6b;
+    text-align: left;
+    font-size: 20px;
+
+}
+.tabela-preco th{
+    background-color: #070505;
+    color: red;
+    padding: 16px 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 2px solid #9ba5a0;
+}
+.tabela-preco td{
+    padding: 16px 20px;
+    border-bottom: 1px solid #0d0e0d;
+    color: white;
+}
+.tabela-preco td:hover{
+    background-color: #d3cece;
+}
